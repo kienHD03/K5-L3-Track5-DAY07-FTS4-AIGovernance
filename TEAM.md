@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 07
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo datasheet của chúng tôi**
+- **Tên nhóm:** FTS4
+- **Lớp:** K5 · L3 · Track 5
+- **Nhóm đọc chéo datasheet của chúng tôi:**
 
 ## Thành viên
 
@@ -10,8 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | `@kienHD03` | | | Chu trình 1 (`ngay-07/vong-doi.csv`), Chu trình 2 (`ngay-07/su-co.csv`), Chu trình 3 & điều kiện Y5–Y6 (`ngay-07/yeu-cau-kiem-duoc.csv`) |
+| 2 | `@emvuthosan` | | | Trọn gói Lab A (`ngay-07/quyet-dinh-nguon.csv`, `ngay-07/quyet-dinh-thuoc-tinh.csv`, `ngay-07/datasheet.md`, `ket-qua/so-lieu-datasheet.md`) |
+| 3 | `@LETHESHIYING` | | | Lab B Bước 7–8 (`ngay-07/khao-sat-phan-loai.csv`, `capstone/khung-ai/danh-muc-ai.csv`) |
+| 4 | `@bngcVu` | | | Lab B Bước 9 (`ngay-07/risk-register.csv`), ghi chép (`ngay-07/lab-7.md`), Capstone (`capstone/van-hanh/charter-v0.md`), kiểm định tổng thể (`labkit`) |
 
 ## Vai trong ba chu trình và Lab 7
 
@@ -19,16 +21,31 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · vòng đời AI | | | |
-| Chu trình 2 · rủi ro AI | | | |
-| Chu trình 3 · yêu cầu kiểm được | | | |
-| Lab 7 | | | |
+| Chu trình 1 · vòng đời AI | `@kienHD03` | `@emvuthosan` | `@LETHESHIYING` |
+| Chu trình 2 · rủi ro AI | `@emvuthosan` | `@LETHESHIYING` | `@bngcVu` |
+| Chu trình 3 · yêu cầu kiểm được | `@LETHESHIYING` | `@bngcVu` | `@kienHD03` |
+| Lab 7 | `@emvuthosan`; `@LETHESHIYING` | `@kienHD03` | `@bngcVu` |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @kienHD03
+
+- Việc đã làm: Hoàn thành bản đồ vòng đời AI (`ngay-07/vong-doi.csv`) với 8 kiểm soát Ngày 3–6 và 3 kiểm soát AI mới (`M1`–`M3`), phân tích 6 sự cố AI thực tế theo khung NIST và Luật 134 (`ngay-07/su-co.csv`), và chuyển hóa 6 yêu cầu kiểm được `Y1`–`Y6` phủ 5/5 nguyên tắc OECD (`ngay-07/yeu-cau-kiem-duoc.csv`).
+- Điều học được: Kiểm soát quản trị dữ liệu cũ (Ngày 3–6) chủ yếu tập trung ở giai đoạn chuẩn bị dữ liệu và thu hồi, để trống giai đoạn kiểm định trước phát hành và giám sát vận hành; đồng thời nguyên tắc AI chỉ có giá trị quản trị khi gắn với chỉ số đo, ngưỡng số cụ thể và owner là chức danh nghiệp vụ.
+
+### @emvuthosan
+
+- Việc đã làm:
+- Điều học được:
+
+### @LETHESHIYING
+
+- Việc đã làm:
+- Điều học được:
+
+### @bngcVu
 
 - Việc đã làm:
 - Điều học được:
