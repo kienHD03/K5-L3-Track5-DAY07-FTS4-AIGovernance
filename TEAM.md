@@ -37,8 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @emvuthosan
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành trọn Lab A cho DriverFast: quyết định nguồn (`ngay-07/quyet-dinh-nguon.csv`) loại S1A, S2, S3 và chỉ giữ S1B_APP có đồng ý riêng, lọc 23 hồ sơ phản đối còn 977 hồ sơ; phân loại 15 cột (`ngay-07/quyet-dinh-thuoc-tinh.csv`) với `gioi_tinh`, `tuoi`, `khu_vuc` ở `KIEM_DINH`, bỏ `ho_ten` (V = 1,00), `thiet_bi` (V = 0,33), `nam_kinh_nghiem`; xuất `ket-qua/so-lieu-datasheet.md` và viết đủ 7 mục `ngay-07/datasheet.md` với kết luận `DUNG_CO_DIEU_KIEN`, chuyển hai điều kiện thành Y5, Y6.
+- Điều học được: Bỏ thuộc tính nhạy cảm khỏi mô hình chưa đủ để hết thiên lệch: nhãn do người gán đã mang thiên lệch (tỉnh lân cận chỉ được duyệt 38% so với 57% dù điểm test gần như bằng nhau, tỷ số 0,66) và biến đại diện như tên đệm, loại điện thoại hay ô kinh nghiệm bị trống vẫn "lộ" giới tính, tuổi; vì vậy phải giữ thuộc tính nhạy cảm riêng để kiểm định công bằng thay vì xóa hẳn.
 
 ### @LETHESHIYING
 

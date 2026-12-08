@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Không có sự đồng ý riêng cho huấn luyện mô hình: điều khoản tuyển dụng 2023–2024 chỉ ghi chung ""cải thiện dịch vụ"", không đủ cơ sở pháp lý cho mục đích mới (Luật 91/2025 Điều 9: đồng ý phải cụ thể theo từng mục đích); 900 hồ sơ",,Chỉ giữ để xét tuyển theo mục đích ban đầu; muốn dùng huấn luyện phải xin đồng ý lại từ ứng viên và báo Pháp chế
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng, không bật sẵn, nêu rõ ""kể cả huấn luyện mô hình""; chỉ hồ sơ có đánh dấu đồng ý được xuất; nhãn là quyết định của nhân viên tuyển dụng CaseCo theo tiêu chí hiện hành; 1.000 hồ sơ 2025–2026",phan_doi_huan_luyen=co,"Lọc bỏ 23 hồ sơ đã phản đối huấn luyện; dùng bản đã ẩn tên đúng phạm vi đồng ý (ho_ten không vào tập huấn luyện); nhãn lịch sử có thể mang thiên lệch của người duyệt nên phải kiểm định công bằng trước phát hành"
+S2_MOI_GIOI,LOAI,"Dữ liệu mua (120 triệu đồng) không rõ mục đích thu thập, không có bằng chứng ứng viên đồng ý; nhãn ""đạt/không đạt"" do môi giới tự gán theo tiêu chí không rõ, không phải quyết định của CaseCo",,Báo Pháp chế rà soát tính hợp pháp của giao dịch mua dữ liệu (hóa đơn ở phòng Mua hàng) và đề xuất tiêu hủy theo Luật 91/2025
+S3_DOI_TAC,LOAI,"Hợp đồng sáp nhập chỉ cho phép dùng ""phục vụ vận hành"" đội xe của hãng cũ, không có đồng ý cho huấn luyện; nhãn là quyết định tuyển của hãng cũ với tiêu chí khác CaseCo",,Báo Pháp chế: dùng cho huấn luyện là vượt mục đích chuyển giao theo hợp đồng
