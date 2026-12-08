@@ -42,8 +42,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @LETHESHIYING
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành phân loại 14 phản hồi khảo sát trong `ngay-07/khao-sat-phan-loai.csv` (8 `CHINH_THUC`, 4 `SHADOW`, 1 `TRUNG_LAP`, 1 `TRANH_LUAN`) và cập nhật `capstone/khung-ai/danh-muc-ai.csv` với 10 hệ thống AI, gồm 4 công cụ shadow. Tôi đã chạy `kiem_khao_sat.py` và `kiem_danh_muc_ai.py` để kiểm tra định dạng; kết quả cũng cho thấy A05 và A10 có tác động nội bộ `CAO` dù mức theo luật được ghi là `THAP`.
+- Điều học được: Tôi học được rằng cần phân loại hệ thống AI theo cách nó được sử dụng và mức độ con người can thiệp; cùng một công nghệ ở hai phòng ban có thể là hai cách dùng khác nhau. Khi bằng chứng còn thiếu, như bảng tính hồi quy hoặc việc hai chatbot A06 có cùng hệ thống kỹ thuật hay không, cần ghi rõ điều cần xác nhận thay vì kết luận chắc chắn. Mức rủi ro theo luật cũng cần được phân biệt với tác động thực tế lên người bị ảnh hưởng.
 
 ### @bngcVu
 
