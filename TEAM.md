@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @bngcVu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Lập risk register (`ngay-07/risk-register.csv`) gồm 10 rủi ro, trong đó 4 rủi ro của DriverFast dùng số liệu Lab A và 4 rủi ro của công cụ shadow AI (A11–A14); hoàn thiện ghi chép `ngay-07/lab-7.md` và mục "Quản trị AI" của charter (bản nháp do trợ lý AI soạn); chạy `python -m labkit --capstone` để kiểm tra hình thức toàn bài.
+- Điều học được: Mức rủi ro theo luật và tác động thật lên con người có thể khác xa nhau (DriverFast là `THAP` theo luật nhưng tác động `CAO` tới cơ hội việc làm), nên risk register nội bộ phải chấm theo khả năng và tác động; công cụ shadow AI như trợ lý lập trình hay chatbot miễn phí có điểm rủi ro cao ngang DriverFast.

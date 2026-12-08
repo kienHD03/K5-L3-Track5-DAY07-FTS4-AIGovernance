@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm FTS4
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–6 từ fork Ngày 6, kể cả phần sửa theo phản hồi Checkpoint 1. Ngày 7 điền mục "Quản trị AI". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -68,13 +68,20 @@
 
 ## Quản trị AI
 
-Điền ở Ngày 7.
+- **Danh mục AI** ([danh-muc-ai.csv](../khung-ai/danh-muc-ai.csv)): 10 hệ thống AI (và 4 quy tắc viết tay), trong đó 4 là shadow AI (A11–A14). 2 hệ thống tác động nội bộ cao: A05 phát hiện cuốc gian lận và A10 DriverFast; theo Luật 134 không hệ thống nào ở mức `CAO` (3 `TRUNG_BINH`, 7 `THAP`, mức sơ bộ). Ưu tiên quản trị A10 trước vì ảnh hưởng cơ hội việc làm và nhãn lịch sử đã lệch (tỷ số duyệt theo khu vực 0,66, nhóm tuổi 0,77). Song song, xử lý ngay việc lộ dữ liệu qua A11 và A12 (rủi ro R07, R08 trong [risk-register.csv](../../ngay-07/risk-register.csv)).
+- **Kiểm soát dùng lại từ Ngày 3–6** ([vong-doi.csv](../../ngay-07/vong-doi.csv)):
+  - Định hình bài toán: cơ sở pháp lý và đồng ý theo mục đích (K6), DPIA (K7).
+  - Dữ liệu: catalog và lineage (K1), quy tắc chất lượng (K2), phân loại trường (K3), ma trận truy cập (K4), lịch lưu giữ (K5), đồng ý (K6), yêu cầu của chủ thể (K8).
+  - Xây dựng: lineage cột đặc trưng (K1), phân loại trường (K3).
+  - Triển khai: ma trận truy cập (K4). Thu hồi: lịch lưu giữ và tiêu hủy (K5), yêu cầu của chủ thể (K8).
+- **Kiểm soát mới riêng cho AI:** kiểm định công bằng, biến đại diện và độ bền trước phát hành (M1, giai đoạn Kiểm định); giám sát trôi dạt, khiếu nại và dừng khẩn cấp (M2, Giám sát); con người xem lại, đảo quyết định và giải thích lý do (M3, Triển khai).
+- **Quy tắc datasheet** (mẫu: [datasheet.md](../../ngay-07/datasheet.md)): không tập dữ liệu nào được dùng để huấn luyện khi chưa có datasheet đủ 7 mục và có kết luận. Owner tập dữ liệu lập (với DriverFast: Trưởng phòng Tuyển dụng tài xế), Trưởng bộ phận Tuân thủ và Pháp chế duyệt trước mỗi phiên bản; kết luận `CHUA_DUNG_DUOC`, hoặc điều kiện chưa đạt, thì không huấn luyện.
+- **Thuộc tính giữ riêng để kiểm định** ([quyet-dinh-thuoc-tinh.csv](../../ngay-07/quyet-dinh-thuoc-tinh.csv)): `gioi_tinh`, `tuoi`, `khu_vuc` không vào mô hình, chỉ dùng để đo tỷ lệ duyệt theo nhóm. `hon_nhan` bỏ hẳn.
+- **Bốn yêu cầu kiểm được theo nguyên tắc OECD** ([yeu-cau-kiem-duoc.csv](../../ngay-07/yeu-cau-kiem-duoc.csv)):
 
-> Thay dòng "Điền ở Ngày 7." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Số hệ thống AI trong danh mục, số hệ thống tác động cao, hệ thống ưu tiên quản trị trước và vì sao: <link capstone/khung-ai/danh-muc-ai.csv>
-> - Kiểm soát của quản trị dữ liệu (Ngày 3–6) được dùng lại ở giai đoạn nào của vòng đời AI: <link ngay-07/vong-doi.csv>
-> - Kiểm soát mới riêng cho AI và giai đoạn của nó (ví dụ kiểm định trước phát hành, giám sát trôi dạt): <...>
-> - Quy tắc bắt buộc datasheet trước khi một tập dữ liệu được dùng để huấn luyện, và ai duyệt datasheet: <link ngay-07/datasheet.md>
-> - Thuộc tính nhạy cảm được giữ riêng để kiểm định thay vì đưa vào mô hình: <link ngay-07/quyet-dinh-thuoc-tinh.csv>
-> - Bốn yêu cầu kiểm được rút từ nguyên tắc AI của OECD (chỉ số, ngưỡng, owner, nhịp kiểm): <link ngay-07/yeu-cau-kiem-duoc.csv>
+| Mã (nguyên tắc) | Chỉ số | Ngưỡng | Owner | Nhịp kiểm |
+|---|---|---|---|---|
+| Y1 (quyền con người) | Tỷ số tỷ lệ duyệt thấp nhất / cao nhất theo giới tính, nhóm tuổi, khu vực | ≥ 0,80 ở mọi nhóm | Trưởng phòng Tuyển dụng tài xế | Mỗi phiên bản |
+| Y2 (minh bạch) | Tỷ lệ thông báo từ chối có lý do chính và hướng dẫn khiếu nại | 100%; phản hồi trong 3 ngày làm việc | Trưởng phòng Tuyển dụng tài xế | Hằng tháng |
+| Y3 (an toàn) | Độ lệch tỷ lệ duyệt và F1 trên 100 hồ sơ chấm lại | Lệch ≤ 5 điểm phần trăm; F1 ≥ 0,80 | Giám đốc Vận hành | Hằng tháng |
+| Y4 (trách nhiệm giải trình) | Tỷ lệ hồ sơ từ chối được người duyệt lại; thời gian phúc khảo | 100%; ≤ 5 ngày làm việc | Trưởng phòng Tuyển dụng tài xế | Mỗi quyết định |
